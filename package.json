@@ -1,0 +1,12 @@
+{
+  "name": "honorstax-homepage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Honors Tax homepage",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
